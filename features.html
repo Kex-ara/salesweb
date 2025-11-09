@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Features — F&B System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =======================
+       HEADER
+  ======================= -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">YourBrand</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="features.html" class="active">Features</a>
+        <a href="index.html#screenshots">Screenshots</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="btn-outline" href="index.html#contact">Contact</a>
+      </nav>
+      <button class="mobile-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- =======================
+       PAGE HERO
+  ======================= -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Core Features of Our F&B System</h1>
+      <p class="lead">
+        Everything you need to manage your food & beverage business —
+        from sales to inventory, finance, and operations.
+      </p>
+    </div>
+  </section>
+
+  <!-- =======================
+       FEATURES LIST
+  ======================= -->
+  <section class="features container">
+    <div class="feature-grid large">
+      <!-- POS SYSTEM -->
+      <article class="feature">
+        <img src="assets/pos.png" alt="POS System" class="feature-img" />
+        <div>
+          <h2>POS System</h2>
+          <p>
+            Fast, user-friendly point of sale that works online or offline. 
+            Handle dine-in, takeaway, and delivery orders with ease. 
+            Supports multiple payment methods and automatic receipt printing.
+          </p>
+        </div>
+      </article>
+
+      <!-- INVENTORY SYSTEM -->
+      <article class="feature">
+        <img src="assets/inventory.png" alt="Inventory System" class="feature-img" />
+        <div>
+          <h2>Inventory System</h2>
+          <p>
+            Track ingredient usage in real time, link raw materials to menu items, 
+            and receive low-stock alerts. Prevent waste and optimize cost control.
+          </p>
+        </div>
+      </article>
+
+      <!-- FINANCE MANAGEMENT -->
+      <article class="feature">
+        <img src="assets/finance.png" alt="Finance Management" class="feature-img" />
+        <div>
+          <h2>Finance Management</h2>
+          <p>
+            Keep tabs on income, expenses, and profits. Automatically generate
+            daily, weekly, or monthly reports and simplify your bookkeeping.
+          </p>
+        </div>
+      </article>
+
+      <!-- MULTI-USER SYSTEM -->
+      <article class="feature">
+        <img src="assets/multiuser.png" alt="Multi-User System" class="feature-img" />
+        <div>
+          <h2>Multi-User System</h2>
+          <p>
+            Create roles for cashiers, managers, and admins — each with unique permissions.
+            Improve accountability and streamline access across your team.
+          </p>
+        </div>
+      </article>
+
+      <!-- BRANCHES SYSTEM -->
+      <article class="feature">
+        <img src="assets/branches.png" alt="Branches System" class="feature-img" />
+        <div>
+          <h2>Branches System</h2>
+          <p>
+            Manage multiple branches from a single dashboard. 
+            Monitor sales, inventory, and staff performance across all outlets effortlessly.
+          </p>
+        </div>
+      </article>
+
+      <!-- STOCKS AND ORDERS -->
+      <article class="feature">
+        <img src="assets/stocks-orders.png" alt="Stocks and Orders" class="feature-img" />
+        <div>
+          <h2>Stocks & Orders</h2>
+          <p>
+            Streamline supply chain management by handling supplier orders, tracking deliveries,
+            and updating stock automatically when items are sold or received.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- =======================
+       CTA
+  ======================= -->
+  <section class="cta container">
+    <div class="cta-box">
+      <h2>Start Managing Your Business Smarter Today</h2>
+      <p>
+        Try our all-in-one F&B system free and experience better control, 
+        faster transactions, and smarter insights.
+      </p>
+      <a href="index.html#pricing" class="btn-primary">Start Free Trial</a>
+    </div>
+  </section>
+
+  <!-- =======================
+       FOOTER
+  ======================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>© <span id="year"></span> YourBrand — Built for modern F&B teams</div>
+      <nav class="foot-nav">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelectorAll(".mobile-toggle").forEach((btn) => {
+      btn.addEventListener("click", () =>
+        document.body.classList.toggle("nav-open")
+      );
+    });
+  </script>
+</body>
+</html>
